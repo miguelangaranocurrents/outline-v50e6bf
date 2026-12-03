@@ -410,6 +410,8 @@ class UiStore {
       this.secondaryRightSidebar = panel;
     } else {
       this.rightSidebar = panel;
+      // The primary pane's panel is persisted so it survives a reload.
+      this.persist();
     }
   };
 

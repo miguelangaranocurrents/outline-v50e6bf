@@ -81,8 +81,10 @@ function PinnedDocuments({
 
   const sensors = useSensors(
     useSensor(PointerSensor, {
+      // Holding the button for longer than the delay starts a drag, so the
+      // delay must be long enough that a deliberate click still opens the card.
       activationConstraint: {
-        delay: 100,
+        delay: 300,
         tolerance: 5,
       },
     }),
